@@ -1,3 +1,7 @@
 Test page for capstone project
 
-Andy Hudson is a Computer Science major. Andy is fluent in C/C++, Java, SQL, BASIC, Python, and has dabbled in Lua, Javascript, and C#. Andy has not completed an internship yet, but is looking into back-end application development for both an internship and post-graduation. Andy has experience working on personal projects, which makes him a strong organizer, preferable to find practical solutions and get tasks done, and adaptable to new skills as required. 
+_Principles found at https://ethics.acm.org/code-of-ethics/software-engineering-code/_
+
+7.02. Assist colleagues in professional development.
+
+8.02. Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time.
